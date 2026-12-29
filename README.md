@@ -1,16 +1,72 @@
-<p align="center">
-  <img src="./arcade/ayan.png" width="100%" alt="Ayan · @kardoonIN · A pixel-art evening in Lucknow">
-</p>
+<a id="top"></a>
+<img src="./arcade/ayan.webp" width="100%" alt="Ayan · @kardoonIN · Lucknow at dusk">
 
-<p align="center">
-  <a href="#about-me">About Me</a>　 ✦　 <a href="#night-shift">Play</a>　 ✦　 <a href="#featured-projects">Projects</a>　 ✦　 <a href="#tech-stack">Tech Stack</a>
-</p>
+<p align="center"><a href="#featured-projects">Projects</a> · <a href="#tech-stack">Tech Stack</a> · <a href="#night-shift">Play</a> · <a href="#about-me">About</a></p>
+
+**Hi, I’m Ayan.** I build privacy tools, Python testing utilities and web apps for campus life.
+
+## Featured Projects
+
+[![Mission 01 · PrivacyBlur](./arcade/privacy.svg)](https://kardoonin.github.io/PrivacyBlur/)
+
+**[PrivacyBlur](https://github.com/kardoonIN/PrivacyBlur)** helps you cover QR codes, names and private details before sharing a screenshot.
+
+[▶ Try the editor](https://kardoonin.github.io/PrivacyBlur/)
+
+<details>
+<summary><strong>Preview the boarding pass editor</strong></summary>
+
+![PrivacyBlur editing a fictional boarding pass](./arcade/boarding.png)
+
+In the editor, hold the reveal button to check the original. Review the masks before exporting a flattened PNG.
+
+</details>
+
+[![Mission 02 · pytest-discovery-lab](./arcade/pytest.svg)](https://kardoonin.github.io/pytest-discovery-lab/)
+
+**[pytest-discovery-lab](https://github.com/kardoonIN/pytest-discovery-lab)** finds tests that disappear from CI even when the total stays the same.
+
+[▶ Compare tests](https://kardoonin.github.io/pytest-discovery-lab/) · [Report a case](https://github.com/kardoonIN/pytest-discovery-lab/issues/new/choose)
+
+<details>
+<summary><strong>See what changed in a sample run</strong></summary>
+
+Both runs collected 200 tests. Comparing their IDs reveals the swap.
+
+```diff
+- tests/test_auth.py::test_logout
++ tests/test_auth.py::test_reset
+```
+
+The tool flags the missing logout test. It also reports a rename as one removal and one addition.
+
+</details>
+
+[![Mission 03 · Student Connect](./arcade/campus.svg)](https://github.com/kardoonIN/student-connect)
+
+**[Student Connect](https://github.com/kardoonIN/student-connect)** brings club auditions, event signups and QR passes together. The prototype uses a fictional college.
+
+[Explore the code](https://github.com/kardoonIN/student-connect) · [Full screenshot](https://github.com/kardoonIN/student-connect/blob/main/docs/clubs.webp)
+
+<details>
+<summary><strong>Preview the club directory</strong></summary>
+
+![Student Connect club directory with sample clubs](./arcade/clubs.webp)
+
+</details>
+
+## Tech Stack
+
+<img src="./arcade/stack-0.svg" alt="Python, TypeScript, JavaScript"> 
+<img src="./arcade/stack-1.svg" alt="HTML, CSS, Tailwind"> 
+<img src="./arcade/stack-2.svg" alt="React, Next.js, Vitest"> 
+<img src="./arcade/stack-3.svg" alt="pytest, Git, GitHub">
 
 ## About Me
 
-Hi, I’m **Ayan**. I build browser apps and Python tools. My favourite bugs are the ones that look like success. A test suite can still show 200 passes after a test goes missing.
+My favourite bugs are the ones that look like success. A test suite can still report 200 passes after a test goes missing. That’s why I compare test IDs in **pytest-discovery-lab**.
 
-I’m also building **[Student Connect](https://github.com/kardoonIN/student-connect)**, a campus app for club auditions, event passes and the occasional double-booked hall.
+I also work on **Student Connect**, where I’m interested in the details of running campus events, from spotting room conflicts to checking passes at the door.
 
 <a id="night-shift"></a>
 
@@ -54,70 +110,6 @@ A spare microphone! Both bookings last three hours, but they start an hour apart
 
 </details>
 
-## Featured Projects
-
-[![Mission 01 · PrivacyBlur](./arcade/privacy.svg)](https://kardoonin.github.io/PrivacyBlur/)
-
-**Redact a screenshot in your browser.** Try the sample boarding pass, review the suggested masks and cover anything the scanner missed.
-
-[▶ Open PrivacyBlur](https://kardoonin.github.io/PrivacyBlur/)　·　[Source code](https://github.com/kardoonIN/PrivacyBlur)
-
-<details>
-<summary><strong>Preview the boarding pass editor</strong></summary>
-
-![PrivacyBlur editing a fictional boarding pass](./arcade/boarding.png)
-
-**Try it**　Hold to reveal the original, then release to check the redacted preview before exporting a flattened PNG.
-
-</details>
-
-[![Mission 02 · pytest-discovery-lab](./arcade/pytest.svg)](https://kardoonin.github.io/pytest-discovery-lab/)
-
-**Find a missing test even when the total stays the same.** Compare two sets of pytest IDs in the browser or run the Python tool in CI.
-
-[▶ Compare tests](https://kardoonin.github.io/pytest-discovery-lab/)　·　[Source code](https://github.com/kardoonIN/pytest-discovery-lab)　·　[Report a case](https://github.com/kardoonIN/pytest-discovery-lab/issues/new/choose)
-
-<details>
-<summary><strong>See what changed in a sample run</strong></summary>
-
-Both runs collected 200 tests. Comparing their IDs reveals the swap.
-
-```diff
-- tests/test_auth.py::test_logout
-+ tests/test_auth.py::test_reset
-```
-
-The tool flags the missing logout test. It also reports a rename as one removal and one addition.
-
-</details>
-
-[![Mission 03 · Student Connect](./arcade/campus.svg)](https://github.com/kardoonIN/student-connect)
-
-**Explore campus life in one place.** Find a club, sign up for auditions or join an event. This early version uses a fictional college.
-
-[▶ Explore Student Connect](https://github.com/kardoonIN/student-connect)　·　[View full screenshot](https://github.com/kardoonIN/student-connect/blob/main/docs/clubs.webp)
-
-<details>
-<summary><strong>Preview the club directory</strong></summary>
-
-![Student Connect club directory with sample clubs](./arcade/clubs.webp)
-
-</details>
-
-## Tech Stack
-
-**Languages & markup**
-
-![Python](./arcade/tech/0.svg) ![TypeScript](./arcade/tech/1.svg) ![JavaScript](./arcade/tech/2.svg) ![HTML](./arcade/tech/3.svg) ![CSS](./arcade/tech/4.svg)
-
-**Frontend**
-
-![React](./arcade/tech/5.svg) ![Next.js](./arcade/tech/6.svg) ![Tailwind](./arcade/tech/7.svg)
-
-**Testing & version control**
-
-![pytest](./arcade/tech/8.svg) ![Vitest](./arcade/tech/9.svg) ![Git](./arcade/tech/10.svg) ![GitHub](./arcade/tech/11.svg)
-
 ---
 
-<p align="center"><a href="#about-me">↑ Back to top</a>　 ✦　 <a href="https://github.com/kardoonIN?tab=repositories">All repositories →</a></p>
+<p align="center"><a href="#top">↑ Back to top</a> · <a href="https://github.com/kardoonIN?tab=repositories">All repositories →</a></p>
