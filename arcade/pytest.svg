@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="124" viewBox="0 0 800 124">
+<title>pytest-discovery-lab</title>
+<path fill="#9461d2" d="M8 0H792V8H800V116H792V124H8V116H0V8H8Z"/>
+<path fill="#1d1035" d="M10 3H790V10H797V114H790V121H10V114H3V10H10Z"/>
+<path fill="#382058" d="M10 3H790V10H797V32H3V10H10Z"/>
+<g fill="#ff94cf"><path d="M18 11h12v12H18zM36 11h12v12H36zM54 11h12v12H54zM764 15h16v4h-16z"/>
+<path d="M24 51h87v52H24z"/></g>
+<g font-family="monospace" font-weight="bold"><text x="87" y="23" font-size="15" letter-spacing="3" fill="#e4caff">MISSION 02</text>
+<text x="40" y="89" font-size="36" fill="#211137">02</text>
+<text x="134" y="87" font-size="31" fill="#fff6dd">pytest-discovery-lab</text></g>
+<g transform="translate(628 43)">
+<path fill="#684392" d="M0 0h140v66H0z"/><path fill="#110b26" d="M4 4h132v58H4z"/><path fill="#7bedc7" d="M12 16h14v4H12zM17 11h4v14h-4zM35 15h80v6H35z"/><path fill="#ff94cf" d="M12 36h14v4H12zM35 35h60v6H35z"/><path fill="#f6dbff" d="M12 49h10v6H12z"/>
+</g></svg>
