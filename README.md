@@ -55,6 +55,12 @@ The tool flags the missing logout test. It also reports a rename as one removal 
 
 </details>
 
+[![Mission 04 · DocRescue](./arcade/rescue.svg)](https://kardoonin.github.io/DocRescue/)
+
+**[DocRescue](https://github.com/kardoonIN/DocRescue)** recovers text from damaged Word, PowerPoint and OpenDocument files in your browser. Try the built-in sample without sharing a document.
+
+[▶ Try the damaged sample](https://kardoonin.github.io/DocRescue/) · [Find an unassigned first issue](https://github.com/kardoonIN/DocRescue/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22%20no%3Aassignee) · [Contributor guide](https://github.com/kardoonIN/DocRescue/blob/main/CONTRIBUTING.md)
+
 ## Tech Stack
 
 <img src="./arcade/stack-0.svg" alt="Python, TypeScript, JavaScript"> 

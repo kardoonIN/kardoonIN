@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="124" viewBox="0 0 800 124">
+<title>DocRescue</title>
+<path fill="#9461d2" d="M8 0H792V8H800V116H792V124H8V116H0V8H8Z"/>
+<path fill="#1d1035" d="M10 3H790V10H797V114H790V121H10V114H3V10H10Z"/>
+<path fill="#382058" d="M10 3H790V10H797V32H3V10H10Z"/>
+<g fill="#82f4ce"><path d="M18 11h12v12H18zM36 11h12v12H36zM54 11h12v12H54zM764 15h16v4h-16z"/>
+<path d="M24 51h87v52H24z"/></g>
+<g font-family="monospace" font-weight="bold"><text x="87" y="23" font-size="15" letter-spacing="3" fill="#e4caff">MISSION 04</text>
+<text x="40" y="89" font-size="36" fill="#211137">04</text>
+<text x="134" y="87" font-size="31" fill="#fff6dd">DocRescue</text></g>
+<g shape-rendering="crispEdges">
+<path fill="#fff6dd" d="M650 41h48l16 16v50h-64z"/>
+<path fill="#9461d2" d="M698 41v16h16M659 64h39v5h-39zM659 75h27v5h-27zM659 86h22v5h-22z"/>
+<path fill="#82f4ce" stroke="#1d1035" stroke-width="4" d="M707 68h16v12h12v16h-12v12h-16V96h-12V80h12z"/>
+</g></svg>
